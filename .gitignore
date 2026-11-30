@@ -1,0 +1,12 @@
+# Build outputs
+result
+result-*
+
+# Secrets must never be committed
+secrets/
+*.env
+.env
+*token*
+
+# Local backups (may contain secrets)
+*.tar.gz
