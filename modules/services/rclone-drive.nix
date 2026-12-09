@@ -10,7 +10,7 @@
       "nofail"
       "allow_other"
       "args2env"
-      "config=/home/jarod/.config/rclone/rclone.conf"
+      "config=/etc/secrets/rclone/drive.conf"
     ];
   };
 }

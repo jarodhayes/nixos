@@ -24,8 +24,8 @@ files=(
   /etc/secrets/containers/unifi-db.env
   /etc/netbird/setup-key
   /etc/wireguard/home.key
+  /etc/secrets/rclone/drive.conf
   "$home/.config/syncthing-gui-password"
-  "$home/.config/rclone/rclone.conf"
 )
 
 missing=()
