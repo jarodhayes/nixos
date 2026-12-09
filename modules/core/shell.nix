@@ -20,8 +20,11 @@
     pkgs.glances
     pkgs.htop
     pkgs.kopia
+    pkgs.nodejs_24
     pkgs.openssl
+    pkgs.php85
     pkgs.pv
+    pkgs.python3
     pkgs.rclone # also needed by the ~/Drive mount (services/rclone-drive.nix)
     pkgs.unzip
     pkgs.vim
